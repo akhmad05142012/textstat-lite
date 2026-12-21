@@ -2,7 +2,7 @@
 
 A small, dependency-free Python command-line utility for analyzing text files.
 
-It reports line count, word count, character count, non-empty lines and the most frequent words.
+It reports line count, word count, character count, and non-empty lines.
 
 ## Requirements
 
@@ -12,7 +12,6 @@ Python 3.9+. No third-party dependencies.
 
 ```bash
 python textstat.py notes.txt
-python textstat.py notes.txt --top 10
 python textstat.py notes.txt --json
 ```
 
